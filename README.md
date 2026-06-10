@@ -1,16 +1,55 @@
-# React + Vite
+# 🚀 OJ Sagar – Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern responsive developer portfolio built with React.js and Vite. It showcases my projects, skills, and experience as a developer.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🔗 Live Demo
+👉 https://oj-sagar-portfolio.netlify.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- React.js
+- Vite
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Features
+- Fully responsive design
+- Clean UI/UX
+- Projects showcase section
+- Skills overview
+- Contact section
+
+---
+
+## 📂 Deployment
+- Hosted on Netlify
+- Continuous deployment via GitHub
+
+---
+
+## 📁 Project Structure
+src/
+public/
+index.html
+vite.config.js
+
+
+---
+
+## 👨‍💻 About Me
+I am a Full Stack Developer focused on building clean, responsive, and efficient web applications.
+
+---
+
+## 📬 Contact
+Feel free to connect or reach out via my portfolio contact section.
+
+---
+
+⭐ If you like this project, consider giving it a star!
