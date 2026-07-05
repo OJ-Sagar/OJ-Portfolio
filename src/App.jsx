@@ -378,7 +378,7 @@ const Hero = () => {
                             animate={{ opacity: showSubtitle ? 1 : 0 }}
                             transition={{ duration: 0.8 }}
                         >
-                            BS Software Engineering graduate (GPA 3.45) from UCP, Lahore.
+                            BS Software Engineering graduate from UCP, Lahore.
                             MERN Stack specialist with AI/ML exposure. Building scalable systems
                             and intelligent applications.
                         </motion.p>
@@ -424,7 +424,7 @@ const Hero = () => {
                                 <p className="pl-4"><span className="text-textMain">stack</span>: [<span className="text-success">"MERN"</span>, <span className="text-success">"AI/ML"</span>, <span className="text-success">"REST APIs"</span>],</p>
                                 <p className="pl-4"><span className="text-textMain">seeking</span>: <span className="text-success">"Software Engineer roles"</span></p>
                                 <p>{'}'}</p>
-                                <p className="text-accent mt-4">developer.buildAwesomeStuff();</p>
+                                {/* <p className="text-accent mt-4">developer.buildAwesomeStuff();</p> */}
                             </div>
 
                             {/* Decorative Elements */}
